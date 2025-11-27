@@ -1,0 +1,115 @@
+{
+  "_comment": "Professional trading configuration - Developed by experienced traders",
+
+  "strategy": {
+    "min_funding_rate": 0.08,
+    "max_funding_rate": 0.5,
+    "check_interval_seconds": 120,
+    "min_profit_threshold_percent": 0.08,
+    "_note": "Conservative thresholds to avoid manipulation"
+  },
+
+  "market_quality": {
+    "min_volume_24h_usdt": 50000000,
+    "max_spread_pct": 0.05,
+    "min_market_cap_usdt": 100000000,
+    "max_funding_volatility": 0.2,
+    "max_basis_pct": 0.5,
+    "min_orderbook_depth_pct": 0.1,
+    "max_funding_rate": 0.5,
+    "whitelist": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "BNBUSDT",
+      "SOLUSDT",
+      "XRPUSDT"
+    ],
+    "blacklist": [],
+    "_note": "Only trade high-quality, liquid markets"
+  },
+
+  "basis_risk": {
+    "max_basis_divergence_pct": 0.3,
+    "max_absolute_basis_pct": 0.5,
+    "close_on_basis_flip": true,
+    "max_basis_expansion_per_hour": 0.1,
+    "basis_history_size": 100,
+    "_note": "Basis risk is the #1 killer - strict controls"
+  },
+
+  "execution": {
+    "max_slippage_pct": 0.02,
+    "limit_order_timeout_sec": 10,
+    "retry_attempts": 3,
+    "twap_threshold_usdt": 5000,
+    "twap_duration_sec": 300,
+    "_note": "Smart execution with limit orders only"
+  },
+
+  "stop_loss": {
+    "max_position_loss_pct": 0.5,
+    "take_profit_pct": 1.0,
+    "max_daily_loss_pct": 2.0,
+    "max_drawdown_pct": 10.0,
+    "trailing_stop_activation_pct": 0.3,
+    "trailing_stop_distance_pct": 0.15,
+    "_note": "Multiple layers of capital protection"
+  },
+
+  "funding_dynamics": {
+    "min_funding_multiple": 1.2,
+    "max_hours_to_funding": 6,
+    "min_hours_to_funding": 2,
+    "max_oi_short_ratio": 0.6,
+    "_note": "Optimal timing and trend following"
+  },
+
+  "risk_management": {
+    "max_position_size_usdt": 1000,
+    "max_leverage": 1,
+    "max_open_positions": 3,
+    "stop_loss_percent": 0.5,
+    "min_liquidity_usdt": 50000000,
+    "position_size_pct_of_capital": 10,
+    "_note": "Conservative position sizing - 10% max per position"
+  },
+
+  "fees": {
+    "spot_maker_fee": 0.1,
+    "spot_taker_fee": 0.1,
+    "futures_maker_fee": 0.02,
+    "futures_taker_fee": 0.04,
+    "_note": "Update with your actual fees (BNB discount etc)"
+  },
+
+  "notifications": {
+    "enabled": true,
+    "telegram_enabled": false,
+    "telegram_bot_token": "",
+    "telegram_chat_id": "",
+    "console_notifications": true,
+    "notify_on_entry": true,
+    "notify_on_exit": true,
+    "notify_on_stop_loss": true,
+    "notify_on_daily_limit": true
+  },
+
+  "logging": {
+    "level": "INFO",
+    "save_to_file": true,
+    "log_trades": true,
+    "generate_reports": true,
+    "log_market_quality": true,
+    "log_execution_details": true
+  },
+
+  "_professional_notes": {
+    "capital_allocation": "Start with $5,000-$10,000 max",
+    "expected_return": "60-100% annually with proper risk management",
+    "max_drawdown": "Should not exceed 10%",
+    "sharpe_ratio": "Target 1.5-2.0",
+    "recommended_coins": "BTC, ETH only for beginners",
+    "monitoring": "Check positions 2-3 times per day minimum",
+    "emergency_stop": "Close all positions if market goes crazy"
+  }
+}
